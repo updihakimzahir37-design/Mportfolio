@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savannah Tech Solutions | Digital Innovation in Kenya</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #0f172a;
+    }
+    .navbar-brand {
+      font-weight: 700;
+      color: #00a859 !important;
+    }
+    .nav-link {
+      color: #fff !important;
+      margin-left: 15px;
+      transition: 0.3s;
+    }
+    .nav-link:hover {
+      color: #00a859 !important;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                  url('https://images.unsplash.com/photo-1581091012184-5c1af7f5c3e7?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      color: white;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      margin-top: 10px;
+    }
+
+    .btn-main {
+      background-color: #00a859;
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .btn-main:hover {
+      background-color: #007a43;
+    }
+
+    /* About */
+    .about {
+      padding: 80px 0;
+    }
+
+    /* Services */
+    .services {
+      padding: 80px 0;
+      background-color: #f9f9f9;
+    }
+
+    .service-card {
+      background: white;
+      border: none;
+      border-radius: 15px;
+      padding: 30px;
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .service-card i {
+      font-size: 40px;
+      color: #00a859;
+      margin-bottom: 15px;
+    }
+
+    /* Contact */
+    .contact {
+      padding: 80px 0;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #0f172a;
+      color: #bbb;
+      text-align: center;
+      padding: 30px 0;
+    }
+
+    footer a {
+      color: #00a859;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #007a43;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Savannah Tech</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container">
+      <h1>Empowering Businesses with Digital Innovation</h1>
+      <p>We deliver smart technology solutions for startups and enterprises across Kenya.</p>
+      <a href="#contact" class="btn btn-main mt-4">Get Started</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1593642532400-2682810df593?auto=format&fit=crop&w=700&q=80" class="img-fluid rounded-3 shadow" alt="About Savannah Tech">
+        </div>
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-3">About Us</h2>
+          <p>Savannah Tech Solutions is a Nairobi-based software company specializing in digital transformation, website development, and mobile app solutions. We help Kenyan businesses grow through modern, scalable technology.</p>
+          <p>Our mission is to empower Africa’s digital future with reliable and affordable technology.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-5">Our Services</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="service-card shadow-sm p-4">
+            <i class="bi bi-globe"></i>
+            <h5 class="fw-bold">Web Development</h5>
+            <p>Modern, responsive websites built with performance and beauty in mind.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-card shadow-sm p-4">
+            <i class="bi bi-phone"></i>
+            <h5 class="fw-bold">Mobile Apps</h5>
+            <p>We build custom Android and iOS apps to help your business connect with users.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-card shadow-sm p-4">
+            <i class="bi bi-cloud"></i>
+            <h5 class="fw-bold">Cloud Solutions</h5>
+            <p>Cloud-based systems that make your business scalable, secure, and efficient.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Get in Touch</h2>
+      <p>Ready to start your digital journey? Contact us today.</p>
+      <a href="mailto:info@savannahtech.co.ke" class="btn btn-main mt-3">Email Us</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Savannah Tech Solutions. All rights reserved.</p>
+    <p>Made with ❤ in Nairobi, Kenya</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</body>
+</html>
